@@ -1,0 +1,15 @@
+{
+  "name": "bachelor-trivia",
+  "version": "1.0.0",
+  "description": "משחק טריוויה למסיבת רווקים – מי החבר הכי טוב של החתן?",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
